@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#f4f3ef">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/clash-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="styles.css?v=7">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -38,7 +38,7 @@
         <div class="panel">
           <h1 id="name"><span>Yusuf</span> <span>Özçetin</span></h1>
           <p class="panel-line">I compress neural networks with tensor networks from quantum physics.</p>
-          <p class="panel-sub">Undergraduate researcher, EEE and Computer Engineering at Turkish-German University, Istanbul. Looking for research internships.</p>
+          <p class="panel-sub">Undergraduate researcher, EEE with a Computer Engineering double major, Turkish-German University, Istanbul. Looking for research internships.</p>
           <svg class="chain chain-panel" viewBox="0 0 320 44" aria-hidden="true" focusable="false">
             <line x1="14" y1="22" x2="306" y2="22" class="bond"/>
             <g class="legs"><line x1="14" y1="22" x2="14" y2="42"/><line x1="72" y1="22" x2="72" y2="42"/><line x1="130" y1="22" x2="130" y2="42"/><line x1="188" y1="22" x2="188" y2="42"/><line x1="246" y1="22" x2="246" y2="42"/><line x1="306" y1="22" x2="306" y2="42"/></g>
@@ -74,15 +74,15 @@
     <div class="sc-notes">
       <h2 id="h-hq" data-reveal>HybridQTN</h2>
       <p class="sc-links" data-reveal><a href="https://github.com/egoistpizza/hybrid-qtn">Code on GitHub</a></p>
+      <p class="sc-pub" data-reveal>Paper under review at <i>Neural Computing and Applications</i>, with me as first and corresponding author.</p>
       <p class="sc-lede" data-reveal>A U-Net keeps half its parameters in the bottleneck, yet that stage only links neighbouring pixels. HybridQTN replaces it with a tensor-network block that lets every position see the whole image, and the network gets smaller and better at once.</p>
       <dl class="facts" data-reveal>
         <div><dt>Parameters</dt><dd>28.9M → 16.0M</dd></div>
         <div><dt>Bottleneck alone</dt><dd>14.2M → 1.16M</dd></div>
-        <div><dt>Test Dice, Kvasir-SEG</dt><dd>0.800 → 0.836</dd></div>
-        <div><dt>Boundary error, HD95</dt><dd>18.5 px lower</dd></div>
-        <div><dt>Validation Dice 0.80 reached</dt><dd>epoch 32, not 56</dd></div>
+        <div><dt>Kvasir-SEG seed pairs won, three GPU models</dt><dd>12 of 12</dd></div>
+        <div><dt>Kvasir-SEG to CVC-ClinicDB transfer runs won</dt><dd>6 of 6</dd></div>
       </dl>
-      <p class="sc-note" data-reveal>Every one of nine seed pairs, across two GPU types and two losses, favours the hybrid. It also wins on CVC-ClinicDB, with sequence-split cross-validation and when trained only on Kvasir-SEG.</p>
+      <p class="sc-note" data-reveal>It is also better on four camouflaged-object test sets and on DUTS. Controls fixed before training show that the gain comes from global mixing, not from the smaller stage. It is worse on road extraction, and cross-validation on CVC-ClinicDB shows only a non-significant gain.</p>
       <p class="sc-note" data-reveal>Team of four students with an academic supervisor, built during inzva's AI Projects #10. I led the methodology, designed the relative (Toeplitz) operator and built most of the training and evaluation pipeline.</p>
     </div>
 
@@ -161,12 +161,14 @@
     </div>
     <ul class="shelf" data-reveal>
       <li><a href="https://github.com/egoistpizza/hybrid-qtn"><span class="t">HybridQTN</span><span class="k k-r">research</span></a></li>
+      <li><a href="https://github.com/egoistpizza/jominy-ml"><span class="t">jominy-ml, steel hardenability</span><span class="k k-r">research</span></a></li>
+      <li><span class="nolink"><span class="t">Semantic change in parliament</span><span class="k k-r">research</span></span></li>
       <li><a href="https://github.com/egoistpizza/movement-segmentation-poc"><span class="t">Segmentation masks for movement</span><span class="k k-r">research</span></a></li>
       <li><a href="https://github.com/neuroinformatics-unit/movement/pull/936"><span class="t">movement draft PR #936</span><span class="k k-o">open source</span></a></li>
       <li><a href="https://qturkiye.org/qsummer-2026/"><span class="t">QSummer 2026, QWorld</span><span class="k k-r">quantum</span></a></li>
       <li><a href="https://github.com/egoistpizza/KayraUAV"><span class="t">Kızagan fighting UAV</span><span class="k k-e">engineering</span></a></li>
       <li><span class="nolink"><span class="t">Mithral air-defence turret</span><span class="k k-e">engineering</span></span></li>
-      <li><span class="nolink"><span class="t">Find, UWB people tracker</span><span class="k k-e">engineering</span></span></li>
+      <li><span class="nolink"><span class="t">Verlust, UWB tracker</span><span class="k k-e">engineering</span></span></li>
       <li><span class="nolink"><span class="t">Dice RNG on MSP430</span><span class="k k-e">engineering</span></span></li>
       <li><a href="https://github.com/egoistpizza/stv-election-cli"><span class="t">stv-election-cli</span><span class="k k-o">tools</span></a></li>
       <li><a href="https://github.com/egoistpizza/LeetQuery"><span class="t">LeetQuery</span><span class="k k-o">tools</span></a></li>
@@ -198,7 +200,8 @@
     <div class="about-row">
       <dl class="side-facts" data-reveal>
         <div><dt>Based in</dt><dd>Istanbul, GMT+3</dd></div>
-        <div><dt>Studying</dt><dd>EEE, 2024–2029, and Computer Engineering double major, Turkish-German University</dd></div>
+        <div><dt>Studying</dt><dd>Electrical and Electronics Engineering with a double major in Computer Engineering, Turkish-German University, graduating 2029</dd></div>
+        <div><dt>Exchange</dt><dd>Erasmus+ at Technische Universität Ilmenau, 2027–28</dd></div>
         <div><dt>Languages</dt><dd>Turkish, English, German</dd></div>
       </dl>
       <p class="about-p" data-reveal>I want neural networks that are smaller without seeing less. Tensor networks, built to describe entangled quantum systems, store a large operator as a chain of small tensors, and the bond dimension sets how much correlation can pass along it. Before HybridQTN I captained a high-school UAV team and wrote its real-time target detection. In summer 2026 I completed QSummer, QWorld's quantum programming school.</p>

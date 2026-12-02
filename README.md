@@ -2,7 +2,7 @@
 
 Personal research portfolio of Yusuf Özçetin, live at **[egoistpizza.github.io](https://egoistpizza.github.io/)**.
 
-I compress neural networks with tensor networks from quantum physics. The site leads with [HybridQTN](https://github.com/egoistpizza/hybrid-qtn), a U-Net whose bottleneck is replaced by a tensor-network block, and then lists my other research, engineering, teaching and events.
+I compress neural networks with tensor networks from quantum physics. The site leads with [HybridQTN](https://github.com/egoistpizza/hybrid-qtn), a U-Net whose bottleneck is replaced by a tensor-network block (paper under review at *Neural Computing and Applications*), and then lists my other research, engineering, teaching and events.
 
 ## What's on the page
 
